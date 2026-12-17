@@ -1,0 +1,9 @@
+
+[2026-12-17 09:15:02] [INFO] [ECU_GATEWAY] DoIP connection established
+[2026-12-17 09:15:05] [INFO] [ECU_ENGINE] ECU communication started
+[2026-12-17 09:15:08] [WARNING] [ECU_GATEWAY] TCP response delay detected
+[2026-12-17 09:15:12] [ERROR] [ECU_ENGINE] UDS diagnostic request failed
+[2026-12-17 09:15:15] [INFO] [ECU_BODY] Communication active
+[2026-12-17 09:15:18] [ERROR] [ECU_GATEWAY] DoIP connection timeout
+[2026-12-17 09:15:22] [DEBUG] [ECU_ENGINE] Received diagnostic response
+[2026-12-17 09:15:25] [WARNING] [ECU_BODY] Unexpected message received

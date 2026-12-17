@@ -1,0 +1,26 @@
+#Python cache
+__pycache__/
+py[cod]
+
+#Virtual environment
+.venv/
+venv/
+
+#IDE settings
+.vscode/
+
+#Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+#Environmental Variables
+.env
+
+#OS Files
+Thumbs.db
+.DS_Store
+
+#Sensitive Files
+*.pem
+*.key
